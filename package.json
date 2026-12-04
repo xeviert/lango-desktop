@@ -11,11 +11,11 @@
     "dist": "cd spaced-repetition-api && npm run build && cd .. && npm run build:frontend && electron-builder"
   },
   "dependencies": {
-    "electron": "^35.0.1"
+    "electron": "^45.6.1"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
-    "electron-builder": "^26.0.12",
+    "electron-builder": "^26.18.0",
     "typescript": "^5.8.0",
     "wait-on": "^8.0.3"
   },

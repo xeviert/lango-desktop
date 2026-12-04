@@ -5,6 +5,7 @@ import helmet from 'helmet'
 import config from './config'
 import errorHandler from './middleware/error-handler'
 import languageRouter from './language/language-router'
+import speakingRouter from './speaking/speaking-router'
 
 const app = express()
 
@@ -17,6 +18,7 @@ app.use(cors())
 app.use(helmet())
 
 app.use('/api/language', languageRouter)
+app.use('/api/speaking', speakingRouter)
 
 app.get('/', (_req, res) => {
   res.send('Hello, Lango!')

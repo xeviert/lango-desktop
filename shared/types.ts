@@ -15,6 +15,76 @@ export interface Language {
 export interface DataFile {
   language: Language;
   words: Word[];
+  speaking?: SpeakingData;
+}
+
+// Phase 2: speaking sentences
+export type SpeakingMode = 'read' | 'translate';
+
+export interface SeedSentence {
+  id: number;
+  french: string;
+  english: string;
+  alternatives?: string[];
+}
+
+export interface SpeakingSentence extends SeedSentence {
+  read_correct: number;
+  translate_correct: number;
+  incorrect_count: number;
+  learned: boolean;
+}
+
+export interface SpeakingData {
+  score: number;
+  sentences: SpeakingSentence[];
+  last_attempt: { id: number; mode: SpeakingMode; isCorrect: boolean } | null;
+}
+
+export interface SpeakingProgress {
+  total: number;
+  learned: number;
+  score: number;
+}
+
+export interface SpeakingHeadResponse extends SpeakingProgress {
+  allSentencesLearned: false;
+  sentence: { id: number; french: string; english: string };
+  mode: SpeakingMode;
+  readCorrect: number;
+  translateCorrect: number;
+  incorrectCount: number;
+  targets: { read: number; translate: number };
+}
+
+export interface SpeakingDoneResponse extends SpeakingProgress {
+  allSentencesLearned: true;
+}
+
+export interface WordResult {
+  word: string;
+  matched: boolean;
+}
+
+export interface SpeakingAttemptResponse extends SpeakingProgress {
+  sentenceId: number;
+  mode: SpeakingMode;
+  noSpeech: boolean;
+  transcript: string;
+  isCorrect: boolean;
+  accuracy: number;
+  expected: string;
+  english: string;
+  words: WordResult[];
+  justLearned: boolean;
+}
+
+export type ModelStatus = 'idle' | 'loading' | 'ready' | 'error';
+
+export interface ModelStatusResponse {
+  status: ModelStatus;
+  progress: number;
+  error?: string;
 }
 
 export interface SeedWord {

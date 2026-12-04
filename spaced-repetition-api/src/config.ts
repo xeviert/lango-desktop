@@ -5,6 +5,9 @@ const config = {
   NODE_ENV: process.env.NODE_ENV || 'development',
   DATA_FILE: path.join(__dirname, '../data/data.json'),
   SEED_FILE: path.join(__dirname, '../data/seed.json'),
+  SPEAKING_SEED_FILE: path.join(__dirname, '../data/phase2-seed.json'),
+  MODEL_CACHE_DIR: path.join(__dirname, '../.models'),
+  WHISPER_MODEL: 'onnx-community/whisper-small',
 }
 
 export = config

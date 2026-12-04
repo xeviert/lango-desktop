@@ -11,6 +11,21 @@ function writeData(data: DataFile): void {
   fs.writeFileSync(config.DATA_FILE, JSON.stringify(data, null, 2))
 }
 
+let seedVocabulary: string[] | null = null
+
+// Mastered words get removed from data.words, so the seed is the full vocabulary when available.
+function getVocabulary(data: DataFile): string[] {
+  if (!seedVocabulary) {
+    try {
+      const seed: SeedWord[] = JSON.parse(fs.readFileSync(config.SEED_FILE, 'utf8'))
+      seedVocabulary = seed.map(w => w.translation)
+    } catch {
+      seedVocabulary = []
+    }
+  }
+  return [...new Set([...seedVocabulary, ...data.words.map(w => w.translation)])]
+}
+
 const LanguageService = {
   getUsersLanguage() {
     const data = readData()
@@ -36,7 +51,7 @@ const LanguageService = {
   submitGuess(guess: string): GuessResponse | AllWordsLearnedResponse {
     const data = readData()
     const word = data.words[0]
-    const isCorrect = isCloseEnough(guess, word.translation)
+    const isCorrect = isCloseEnough(guess, word.translation, getVocabulary(data))
 
     if (isCorrect) {
       word.correct_count++

@@ -19,7 +19,7 @@ interface Phase {
 
 const PHASES: Phase[] = [
   { step: 1, title: 'Word Flashcards', description: 'Build vocabulary with spaced repetition', path: '/learn', unlocked: true },
-  { step: 2, title: 'Coming Soon', description: 'Next phase unlocks after mastering Phase 1', path: null, unlocked: false },
+  { step: 2, title: 'Speaking Sentences', description: 'Read sentences aloud, then say them in French', path: '/speak', unlocked: true },
   { step: 3, title: 'Coming Soon', description: 'More challenges ahead', path: null, unlocked: false },
 ];
 

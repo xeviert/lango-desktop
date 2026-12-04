@@ -5,6 +5,7 @@ import { ErrorBoundary } from '@/components/ErrorBoundary/ErrorBoundary';
 import Header from '@/components/Header/Header';
 import DashboardRoute from '@/routes/DashboardRoute/DashboardRoute';
 import LearningRoute from '@/routes/LearningRoute/LearningRoute';
+import SpeakingRoute from '@/routes/SpeakingRoute/SpeakingRoute';
 import NotFoundRoute from '@/routes/NotFoundRoute/NotFoundRoute';
 
 const pageTransition = {
@@ -42,6 +43,14 @@ export default function App() {
                   element={
                     <AnimatedPage>
                       <LearningRoute />
+                    </AnimatedPage>
+                  }
+                />
+                <Route
+                  path="/speak"
+                  element={
+                    <AnimatedPage>
+                      <SpeakingRoute />
                     </AnimatedPage>
                   }
                 />

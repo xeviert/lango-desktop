@@ -52,6 +52,9 @@ app.whenReady().then(() => {
 
     const config = require(path.join(apiBasePath, 'config.js'));
     config.DATA_FILE = dataFilePath;
+    config.SEED_FILE = path.join(process.resourcesPath, 'seed.json');
+    config.SPEAKING_SEED_FILE = path.join(process.resourcesPath, 'phase2-seed.json');
+    config.MODEL_CACHE_DIR = path.join(app.getPath('userData'), 'models');
 
     const expressApp = require(path.join(apiBasePath, 'app.js')).default;
     const LanguageService = require(path.join(apiBasePath, 'language', 'language-service.js')).default;

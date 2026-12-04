@@ -32,10 +32,23 @@
       "spaced-repetition-api/package.json",
       "spaced-repetition/dist/**/*"
     ],
+    "asarUnpack": [
+      "spaced-repetition-api/node_modules/onnxruntime-node/**/*",
+      "spaced-repetition-api/node_modules/sharp/**/*",
+      "spaced-repetition-api/node_modules/@img/**/*"
+    ],
     "extraResources": [
       {
         "from": "spaced-repetition-api/data/data.json",
         "to": "seed-data.json"
+      },
+      {
+        "from": "spaced-repetition-api/data/seed.json",
+        "to": "seed.json"
+      },
+      {
+        "from": "spaced-repetition-api/data/phase2-seed.json",
+        "to": "phase2-seed.json"
       }
     ],
     "win": {

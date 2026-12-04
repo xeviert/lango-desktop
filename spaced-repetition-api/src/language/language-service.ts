@@ -1,15 +1,8 @@
 import fs from 'fs'
 import config from '../config'
+import { readData, writeData } from '../data-file'
 import { isCloseEnough } from './fuzzy-match'
 import type { DataFile, SeedWord, HeadResponse, GuessResponse, AllWordsLearnedResponse } from '../../../shared/types'
-
-function readData(): DataFile {
-  return JSON.parse(fs.readFileSync(config.DATA_FILE, 'utf8'))
-}
-
-function writeData(data: DataFile): void {
-  fs.writeFileSync(config.DATA_FILE, JSON.stringify(data, null, 2))
-}
 
 let seedVocabulary: string[] | null = null
 

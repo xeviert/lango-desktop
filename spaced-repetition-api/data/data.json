@@ -2,197 +2,17 @@
   "language": {
     "id": 1,
     "name": "French",
-    "total_score": 210
+    "total_score": 407
   },
   "words": [
     {
-      "id": 19,
+      "id": 16,
       "language_id": 1,
-      "original": "plus",
-      "translation": "more",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 32,
-      "language_id": 1,
-      "original": "comme",
-      "translation": "like",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 79,
-      "language_id": 1,
-      "original": "jeune",
-      "translation": "young",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 60,
-      "language_id": 1,
-      "original": "votre/vos",
-      "translation": "your",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 113,
-      "language_id": 1,
-      "original": "prendre",
-      "translation": "to take",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 96,
-      "language_id": 1,
-      "original": "peu",
-      "translation": "few",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 1
-    },
-    {
-      "id": 42,
-      "language_id": 1,
-      "original": "homme (masc.)",
-      "translation": "man",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 55,
-      "language_id": 1,
-      "original": "elles",
-      "translation": "they",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 69,
-      "language_id": 1,
-      "original": "simple",
-      "translation": "simple",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 117,
-      "language_id": 1,
-      "original": "signifier",
-      "translation": "to mean",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 47,
-      "language_id": 1,
-      "original": "école (fem.)",
-      "translation": "school",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 62,
-      "language_id": 1,
-      "original": "rouge",
-      "translation": "red",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 38,
-      "language_id": 1,
-      "original": "elle",
-      "translation": "she",
+      "original": "sur",
+      "translation": "on",
       "memory_value": 1,
       "correct_count": 0,
-      "incorrect_count": 1
-    },
-    {
-      "id": 18,
-      "language_id": 1,
-      "original": "pas",
-      "translation": "not",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 77,
-      "language_id": 1,
-      "original": "mauvais",
-      "translation": "bad",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 31,
-      "language_id": 1,
-      "original": "nous",
-      "translation": "we",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 1
-    },
-    {
-      "id": 5,
-      "language_id": 1,
-      "original": "être",
-      "translation": "to be",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 97,
-      "language_id": 1,
-      "original": "très",
-      "translation": "very",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 46,
-      "language_id": 1,
-      "original": "travail (masc.)",
-      "translation": "work",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 33,
-      "language_id": 1,
-      "original": "où",
-      "translation": "where",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 66,
-      "language_id": 1,
-      "original": "rose",
-      "translation": "pink",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
+      "incorrect_count": 4
     },
     {
       "id": 107,
@@ -201,366 +21,6 @@
       "translation": "to spell",
       "memory_value": 1,
       "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 111,
-      "language_id": 1,
-      "original": "parler",
-      "translation": "to talk",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 116,
-      "language_id": 1,
-      "original": "penser",
-      "translation": "to think",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 67,
-      "language_id": 1,
-      "original": "blanc",
-      "translation": "white",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 73,
-      "language_id": 1,
-      "original": "mince",
-      "translation": "thin",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 11,
-      "language_id": 1,
-      "original": "dans",
-      "translation": "in",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 50,
-      "language_id": 1,
-      "original": "lumière (fem.)",
-      "translation": "light",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 78,
-      "language_id": 1,
-      "original": "vieux",
-      "translation": "old",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 72,
-      "language_id": 1,
-      "original": "grand",
-      "translation": "big",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 21,
-      "language_id": 1,
-      "original": "par",
-      "translation": "by",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 2
-    },
-    {
-      "id": 35,
-      "language_id": 1,
-      "original": "leur",
-      "translation": "their",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 1
-    },
-    {
-      "id": 84,
-      "language_id": 1,
-      "original": "depuis",
-      "translation": "since",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 3
-    },
-    {
-      "id": 59,
-      "language_id": 1,
-      "original": "notre/nos",
-      "translation": "our",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 30,
-      "language_id": 1,
-      "original": "mais",
-      "translation": "but",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 104,
-      "language_id": 1,
-      "original": "jouer",
-      "translation": "to play",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 26,
-      "language_id": 1,
-      "original": "son",
-      "translation": "his/her/its",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 2
-    },
-    {
-      "id": 2,
-      "language_id": 1,
-      "original": "de",
-      "translation": "of",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 56,
-      "language_id": 1,
-      "original": "mon/ma/mes",
-      "translation": "my",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 76,
-      "language_id": 1,
-      "original": "bon",
-      "translation": "good",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 29,
-      "language_id": 1,
-      "original": "on",
-      "translation": "one",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 1
-    },
-    {
-      "id": 108,
-      "language_id": 1,
-      "original": "essayer",
-      "translation": "to try",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 3
-    },
-    {
-      "id": 109,
-      "language_id": 1,
-      "original": "voyager",
-      "translation": "to travel",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 17,
-      "language_id": 1,
-      "original": "se",
-      "translation": "oneself",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 2
-    },
-    {
-      "id": 54,
-      "language_id": 1,
-      "original": "ils",
-      "translation": "they",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 6,
-      "language_id": 1,
-      "original": "et",
-      "translation": "and",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 63,
-      "language_id": 1,
-      "original": "bleu",
-      "translation": "blue",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 13,
-      "language_id": 1,
-      "original": "il",
-      "translation": "he",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 92,
-      "language_id": 1,
-      "original": "ici",
-      "translation": "here",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 14,
-      "language_id": 1,
-      "original": "qui",
-      "translation": "who",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 53,
-      "language_id": 1,
-      "original": "vous",
-      "translation": "you all",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 16,
-      "language_id": 1,
-      "original": "sur",
-      "translation": "on",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 1
-    },
-    {
-      "id": 7,
-      "language_id": 1,
-      "original": "en",
-      "translation": "in",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 15,
-      "language_id": 1,
-      "original": "ne",
-      "translation": "not",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 89,
-      "language_id": 1,
-      "original": "sous",
-      "translation": "under",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 2
-    },
-    {
-      "id": 83,
-      "language_id": 1,
-      "original": "contre",
-      "translation": "against",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 70,
-      "language_id": 1,
-      "original": "dur",
-      "translation": "hard",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 9,
-      "language_id": 1,
-      "original": "que",
-      "translation": "that",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 41,
-      "language_id": 1,
-      "original": "femme (fem.)",
-      "translation": "woman",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 44,
-      "language_id": 1,
-      "original": "maison (fem.)",
-      "translation": "house",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 81,
-      "language_id": 1,
-      "original": "triste",
-      "translation": "sad",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 94,
-      "language_id": 1,
-      "original": "assez",
-      "translation": "enough",
-      "memory_value": 1,
-      "correct_count": 0,
       "incorrect_count": 2
     },
     {
@@ -569,26 +29,53 @@
       "original": "faire",
       "translation": "to do",
       "memory_value": 1,
-      "correct_count": 0,
+      "correct_count": 4,
       "incorrect_count": 2
     },
     {
-      "id": 52,
+      "id": 20,
       "language_id": 1,
-      "original": "tu",
-      "translation": "you",
+      "original": "pouvoir",
+      "translation": "to be able to",
       "memory_value": 1,
-      "correct_count": 2,
+      "correct_count": 5,
+      "incorrect_count": 2
+    },
+    {
+      "id": 114,
+      "language_id": 1,
+      "original": "obtenir",
+      "translation": "to get",
+      "memory_value": 1,
+      "correct_count": 4,
+      "incorrect_count": 2
+    },
+    {
+      "id": 37,
+      "language_id": 1,
+      "original": "dire",
+      "translation": "to say",
+      "memory_value": 1,
+      "correct_count": 5,
       "incorrect_count": 0
     },
     {
-      "id": 112,
+      "id": 56,
       "language_id": 1,
-      "original": "construire",
-      "translation": "to build",
+      "original": "mon/ma/mes",
+      "translation": "my",
       "memory_value": 1,
-      "correct_count": 2,
+      "correct_count": 3,
       "incorrect_count": 0
+    },
+    {
+      "id": 19,
+      "language_id": 1,
+      "original": "plus",
+      "translation": "more",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 1
     },
     {
       "id": 65,
@@ -596,8 +83,80 @@
       "original": "jaune",
       "translation": "yellow",
       "memory_value": 1,
-      "correct_count": 2,
+      "correct_count": 4,
       "incorrect_count": 0
+    },
+    {
+      "id": 8,
+      "language_id": 1,
+      "original": "avoir",
+      "translation": "to have",
+      "memory_value": 1,
+      "correct_count": 1,
+      "incorrect_count": 5
+    },
+    {
+      "id": 105,
+      "language_id": 1,
+      "original": "lire",
+      "translation": "to read",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 52,
+      "language_id": 1,
+      "original": "tu",
+      "translation": "you",
+      "memory_value": 1,
+      "correct_count": 4,
+      "incorrect_count": 1
+    },
+    {
+      "id": 35,
+      "language_id": 1,
+      "original": "leur",
+      "translation": "their",
+      "memory_value": 1,
+      "correct_count": 1,
+      "incorrect_count": 4
+    },
+    {
+      "id": 89,
+      "language_id": 1,
+      "original": "sous",
+      "translation": "under",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 5
+    },
+    {
+      "id": 82,
+      "language_id": 1,
+      "original": "après",
+      "translation": "after",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 3
+    },
+    {
+      "id": 18,
+      "language_id": 1,
+      "original": "pas",
+      "translation": "not",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 1
+    },
+    {
+      "id": 39,
+      "language_id": 1,
+      "original": "devoir",
+      "translation": "to have to",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 5
     },
     {
       "id": 98,
@@ -605,7 +164,34 @@
       "original": "jamais",
       "translation": "never",
       "memory_value": 1,
-      "correct_count": 1,
+      "correct_count": 3,
+      "incorrect_count": 0
+    },
+    {
+      "id": 104,
+      "language_id": 1,
+      "original": "jouer",
+      "translation": "to play",
+      "memory_value": 1,
+      "correct_count": 4,
+      "incorrect_count": 0
+    },
+    {
+      "id": 86,
+      "language_id": 1,
+      "original": "devant",
+      "translation": "in front of",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 3
+    },
+    {
+      "id": 113,
+      "language_id": 1,
+      "original": "prendre",
+      "translation": "to take",
+      "memory_value": 1,
+      "correct_count": 5,
       "incorrect_count": 0
     },
     {
@@ -614,25 +200,61 @@
       "original": "entre",
       "translation": "between",
       "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 85,
-      "language_id": 1,
-      "original": "derrière",
-      "translation": "behind",
-      "memory_value": 1,
-      "correct_count": 1,
+      "correct_count": 4,
       "incorrect_count": 1
     },
     {
-      "id": 75,
+      "id": 9,
       "language_id": 1,
-      "original": "froid",
-      "translation": "cold",
+      "original": "que",
+      "translation": "that",
       "memory_value": 1,
-      "correct_count": 2,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 120,
+      "language_id": 1,
+      "original": "voir",
+      "translation": "to see",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 3
+    },
+    {
+      "id": 78,
+      "language_id": 1,
+      "original": "vieux",
+      "translation": "old",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 116,
+      "language_id": 1,
+      "original": "penser",
+      "translation": "to think",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 66,
+      "language_id": 1,
+      "original": "rose",
+      "translation": "pink",
+      "memory_value": 1,
+      "correct_count": 4,
+      "incorrect_count": 1
+    },
+    {
+      "id": 54,
+      "language_id": 1,
+      "original": "ils",
+      "translation": "they",
+      "memory_value": 1,
+      "correct_count": 4,
       "incorrect_count": 0
     },
     {
@@ -642,115 +264,25 @@
       "translation": "close",
       "memory_value": 1,
       "correct_count": 1,
-      "incorrect_count": 0
+      "incorrect_count": 2
     },
     {
-      "id": 105,
+      "id": 38,
       "language_id": 1,
-      "original": "lire",
-      "translation": "to read",
+      "original": "elle",
+      "translation": "she",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 4
+    },
+    {
+      "id": 96,
+      "language_id": 1,
+      "original": "peu",
+      "translation": "few",
       "memory_value": 1,
       "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 93,
-      "language_id": 1,
-      "original": "loin",
-      "translation": "far",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 115,
-      "language_id": 1,
-      "original": "donner",
-      "translation": "to give",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 80,
-      "language_id": 1,
-      "original": "heureux",
-      "translation": "happy",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 121,
-      "language_id": 1,
-      "original": "regarder",
-      "translation": "to look",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 1
-    },
-    {
-      "id": 71,
-      "language_id": 1,
-      "original": "petit",
-      "translation": "small",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 48,
-      "language_id": 1,
-      "original": "voyage (masc.)",
-      "translation": "trip",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 91,
-      "language_id": 1,
-      "original": "sans",
-      "translation": "without",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 103,
-      "language_id": 1,
-      "original": "vouloir",
-      "translation": "to want",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 0
-    },
-    {
-      "id": 37,
-      "language_id": 1,
-      "original": "dire",
-      "translation": "to say",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 51,
-      "language_id": 1,
-      "original": "phrase (fem.)",
-      "translation": "sentence",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 28,
-      "language_id": 1,
-      "original": "autre",
-      "translation": "other",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
+      "incorrect_count": 3
     },
     {
       "id": 100,
@@ -759,160 +291,34 @@
       "translation": "together",
       "memory_value": 1,
       "correct_count": 2,
-      "incorrect_count": 2
+      "incorrect_count": 5
     },
     {
-      "id": 24,
+      "id": 85,
       "language_id": 1,
-      "original": "tout",
-      "translation": "all",
+      "original": "derrière",
+      "translation": "behind",
       "memory_value": 1,
       "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 106,
-      "language_id": 1,
-      "original": "ajouter",
-      "translation": "to add",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 8,
-      "language_id": 1,
-      "original": "avoir",
-      "translation": "to have",
-      "memory_value": 1,
-      "correct_count": 0,
-      "incorrect_count": 2
-    },
-    {
-      "id": 119,
-      "language_id": 1,
-      "original": "écrire",
-      "translation": "to write",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 95,
-      "language_id": 1,
-      "original": "beaucoup",
-      "translation": "a lot",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 2
-    },
-    {
-      "id": 118,
-      "language_id": 1,
-      "original": "utiliser",
-      "translation": "to use",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 27,
-      "language_id": 1,
-      "original": "mettre",
-      "translation": "to put",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 3,
-      "language_id": 1,
-      "original": "un",
-      "translation": "a",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 120,
-      "language_id": 1,
-      "original": "voir",
-      "translation": "to see",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 2
-    },
-    {
-      "id": 74,
-      "language_id": 1,
-      "original": "chaud",
-      "translation": "hot",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 43,
-      "language_id": 1,
-      "original": "ami/amie (masc./fem.)",
-      "translation": "friend",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 20,
-      "language_id": 1,
-      "original": "pouvoir",
-      "translation": "to be able to",
-      "memory_value": 1,
-      "correct_count": 2,
       "incorrect_count": 1
     },
     {
-      "id": 10,
+      "id": 17,
       "language_id": 1,
-      "original": "pour",
-      "translation": "for",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 57,
-      "language_id": 1,
-      "original": "ton/ta/tes",
-      "translation": "your",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 2
-    },
-    {
-      "id": 86,
-      "language_id": 1,
-      "original": "devant",
-      "translation": "in front of",
+      "original": "se",
+      "translation": "oneself",
       "memory_value": 1,
       "correct_count": 0,
-      "incorrect_count": 3
+      "incorrect_count": 5
     },
     {
-      "id": 23,
+      "id": 60,
       "language_id": 1,
-      "original": "avec",
-      "translation": "with",
+      "original": "votre/vos",
+      "translation": "your",
       "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 64,
-      "language_id": 1,
-      "original": "vert",
-      "translation": "green",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
+      "correct_count": 2,
+      "incorrect_count": 2
     },
     {
       "id": 61,
@@ -920,50 +326,77 @@
       "original": "leur/leurs",
       "translation": "their",
       "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 3
+    },
+    {
+      "id": 93,
+      "language_id": 1,
+      "original": "loin",
+      "translation": "far",
+      "memory_value": 1,
       "correct_count": 1,
       "incorrect_count": 2
     },
     {
-      "id": 40,
+      "id": 55,
       "language_id": 1,
-      "original": "avant",
-      "translation": "before",
+      "original": "elles",
+      "translation": "they",
       "memory_value": 1,
-      "correct_count": 3,
+      "correct_count": 5,
       "incorrect_count": 0
     },
     {
-      "id": 1,
+      "id": 108,
       "language_id": 1,
-      "original": "le",
-      "translation": "the",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 58,
-      "language_id": 1,
-      "original": "son/sa/ses",
-      "translation": "his, her",
+      "original": "essayer",
+      "translation": "to try",
       "memory_value": 1,
       "correct_count": 0,
-      "incorrect_count": 3
+      "incorrect_count": 6
     },
     {
-      "id": 110,
+      "id": 111,
       "language_id": 1,
-      "original": "écouter",
-      "translation": "to listen",
+      "original": "parler",
+      "translation": "to talk",
       "memory_value": 1,
-      "correct_count": 3,
+      "correct_count": 5,
       "incorrect_count": 0
     },
     {
-      "id": 99,
+      "id": 29,
       "language_id": 1,
-      "original": "longtemps",
-      "translation": "long time",
+      "original": "on",
+      "translation": "one",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 4
+    },
+    {
+      "id": 76,
+      "language_id": 1,
+      "original": "bon",
+      "translation": "good",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 79,
+      "language_id": 1,
+      "original": "jeune",
+      "translation": "young",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 1
+    },
+    {
+      "id": 7,
+      "language_id": 1,
+      "original": "en",
+      "translation": "in",
       "memory_value": 1,
       "correct_count": 3,
       "incorrect_count": 0
@@ -975,25 +408,142 @@
       "translation": "there",
       "memory_value": 1,
       "correct_count": 0,
-      "incorrect_count": 3
+      "incorrect_count": 6
     },
     {
-      "id": 39,
+      "id": 97,
       "language_id": 1,
-      "original": "devoir",
-      "translation": "to have to",
+      "original": "très",
+      "translation": "very",
       "memory_value": 1,
-      "correct_count": 0,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 103,
+      "language_id": 1,
+      "original": "vouloir",
+      "translation": "to want",
+      "memory_value": 1,
+      "correct_count": 1,
       "incorrect_count": 3
     },
     {
-      "id": 49,
+      "id": 83,
       "language_id": 1,
-      "original": "livre (masc.)",
-      "translation": "book",
+      "original": "contre",
+      "translation": "against",
       "memory_value": 1,
       "correct_count": 3,
       "incorrect_count": 0
+    },
+    {
+      "id": 26,
+      "language_id": 1,
+      "original": "son",
+      "translation": "his/her/its",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 5
+    },
+    {
+      "id": 70,
+      "language_id": 1,
+      "original": "dur",
+      "translation": "hard",
+      "memory_value": 1,
+      "correct_count": 4,
+      "incorrect_count": 0
+    },
+    {
+      "id": 109,
+      "language_id": 1,
+      "original": "voyager",
+      "translation": "to travel",
+      "memory_value": 1,
+      "correct_count": 2,
+      "incorrect_count": 2
+    },
+    {
+      "id": 91,
+      "language_id": 1,
+      "original": "sans",
+      "translation": "without",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 44,
+      "language_id": 1,
+      "original": "maison (fem.)",
+      "translation": "house",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 15,
+      "language_id": 1,
+      "original": "ne",
+      "translation": "not",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 11,
+      "language_id": 1,
+      "original": "dans",
+      "translation": "in",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 80,
+      "language_id": 1,
+      "original": "heureux",
+      "translation": "happy",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 47,
+      "language_id": 1,
+      "original": "école (fem.)",
+      "translation": "school",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 0
+    },
+    {
+      "id": 121,
+      "language_id": 1,
+      "original": "regarder",
+      "translation": "to look",
+      "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 1
+    },
+    {
+      "id": 57,
+      "language_id": 1,
+      "original": "ton/ta/tes",
+      "translation": "your",
+      "memory_value": 1,
+      "correct_count": 2,
+      "incorrect_count": 3
+    },
+    {
+      "id": 58,
+      "language_id": 1,
+      "original": "son/sa/ses",
+      "translation": "his, her",
+      "memory_value": 1,
+      "correct_count": 1,
+      "incorrect_count": 5
     },
     {
       "id": 87,
@@ -1001,89 +551,671 @@
       "original": "pendant",
       "translation": "during",
       "memory_value": 1,
+      "correct_count": 3,
+      "incorrect_count": 3
+    },
+    {
+      "id": 84,
+      "language_id": 1,
+      "original": "depuis",
+      "translation": "since",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 6
+    },
+    {
+      "id": 73,
+      "language_id": 1,
+      "original": "mince",
+      "translation": "thin",
+      "memory_value": 1,
+      "correct_count": 5,
+      "incorrect_count": 1
+    },
+    {
+      "id": 94,
+      "language_id": 1,
+      "original": "assez",
+      "translation": "enough",
+      "memory_value": 1,
+      "correct_count": 0,
+      "incorrect_count": 4
+    },
+    {
+      "id": 27,
+      "language_id": 1,
+      "original": "mettre",
+      "translation": "to put",
+      "memory_value": 1,
+      "correct_count": 2,
+      "incorrect_count": 2
+    },
+    {
+      "id": 31,
+      "language_id": 1,
+      "original": "nous",
+      "translation": "we",
+      "memory_value": 1,
       "correct_count": 0,
       "incorrect_count": 3
     },
     {
-      "id": 12,
+      "id": 21,
       "language_id": 1,
-      "original": "ce",
-      "translation": "this",
+      "original": "par",
+      "translation": "by",
       "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
-    },
-    {
-      "id": 4,
-      "language_id": 1,
-      "original": "à",
-      "translation": "to",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 102,
-      "language_id": 1,
-      "original": "aller",
-      "translation": "to go",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 22,
-      "language_id": 1,
-      "original": "je",
-      "translation": "I",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 34,
-      "language_id": 1,
-      "original": "si",
-      "translation": "if",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 82,
-      "language_id": 1,
-      "original": "après",
-      "translation": "after",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 2
-    },
-    {
-      "id": 45,
-      "language_id": 1,
-      "original": "monde (masc.)",
-      "translation": "world",
-      "memory_value": 1,
-      "correct_count": 3,
-      "incorrect_count": 0
-    },
-    {
-      "id": 114,
-      "language_id": 1,
-      "original": "obtenir",
-      "translation": "to get",
-      "memory_value": 1,
-      "correct_count": 1,
-      "incorrect_count": 2
-    },
-    {
-      "id": 68,
-      "language_id": 1,
-      "original": "noir",
-      "translation": "black",
-      "memory_value": 1,
-      "correct_count": 2,
-      "incorrect_count": 0
+      "correct_count": 0,
+      "incorrect_count": 5
     }
-  ]
+  ],
+  "speaking": {
+    "score": 0,
+    "sentences": [
+      {
+        "id": 1,
+        "french": "Le livre est sur la table.",
+        "english": "The book is on the table.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 2,
+        "french": "La maison est très grande.",
+        "english": "The house is very big.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 3,
+        "french": "Je vais à l'école avec mon ami.",
+        "english": "I am going to school with my friend.",
+        "alternatives": [
+          "Je vais à l'école avec mon amie."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 4,
+        "french": "Elle aime beaucoup la musique.",
+        "english": "She likes music a lot.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 5,
+        "french": "Nous voulons voyager ensemble.",
+        "english": "We want to travel together.",
+        "alternatives": [
+          "On veut voyager ensemble."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 6,
+        "french": "Il fait très froid ici.",
+        "english": "It is very cold here.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 7,
+        "french": "Le café est très chaud.",
+        "english": "The coffee is very hot.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 8,
+        "french": "Mon ami a un vieux piano.",
+        "english": "My friend has an old piano.",
+        "alternatives": [
+          "Mon amie a un vieux piano."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 9,
+        "french": "Tu peux répéter la phrase ?",
+        "english": "Can you (informal) repeat the sentence?",
+        "alternatives": [
+          "Peux-tu répéter la phrase ?",
+          "Est-ce que tu peux répéter la phrase ?"
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 10,
+        "french": "Je ne veux pas jouer.",
+        "english": "I do not want to play.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 11,
+        "french": "Elle lit un livre rouge.",
+        "english": "She is reading a red book.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 12,
+        "french": "Le monde est très grand.",
+        "english": "The world is very big.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 13,
+        "french": "Nous écoutons la radio ensemble.",
+        "english": "We listen to the radio together.",
+        "alternatives": [
+          "On écoute la radio ensemble."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 14,
+        "french": "Il travaille dans un restaurant.",
+        "english": "He works in a restaurant.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 15,
+        "french": "Je pense que c'est possible.",
+        "english": "I think that it is possible.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 16,
+        "french": "C'est une idée importante.",
+        "english": "It is an important idea.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 17,
+        "french": "Vous parlez très bien.",
+        "english": "You (formal) speak very well.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 18,
+        "french": "Ils jouent au parc après l'école.",
+        "english": "They play in the park after school.",
+        "alternatives": [
+          "Elles jouent au parc après l'école."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 19,
+        "french": "La femme regarde la photo.",
+        "english": "The woman is looking at the photo.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 20,
+        "french": "L'homme prend le train.",
+        "english": "The man takes the train.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 21,
+        "french": "Je veux un chocolat chaud.",
+        "english": "I want a hot chocolate.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 22,
+        "french": "Nous allons au restaurant ensemble.",
+        "english": "We are going to the restaurant together.",
+        "alternatives": [
+          "On va au restaurant ensemble."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 23,
+        "french": "Mon école est loin d'ici.",
+        "english": "My school is far from here.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 24,
+        "french": "Le parc est près de la maison.",
+        "english": "The park is close to the house.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 25,
+        "french": "Il ne joue jamais du piano.",
+        "english": "He never plays the piano.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 26,
+        "french": "Elle a beaucoup de travail.",
+        "english": "She has a lot of work.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 27,
+        "french": "Je dois écrire un message.",
+        "english": "I have to write a message.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 28,
+        "french": "Tu veux du café ?",
+        "english": "Do you (informal) want some coffee?",
+        "alternatives": [
+          "Est-ce que tu veux du café ?",
+          "Veux-tu du café ?"
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 29,
+        "french": "Le piano noir est derrière la table.",
+        "english": "The black piano is behind the table.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 30,
+        "french": "La photo est sous le livre.",
+        "english": "The photo is under the book.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 31,
+        "french": "Je voyage avec ma famille.",
+        "english": "I travel with my family.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 32,
+        "french": "Nous sommes amis depuis longtemps.",
+        "english": "We have been friends for a long time.",
+        "alternatives": [
+          "Nous sommes amies depuis longtemps.",
+          "On est amis depuis longtemps."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 33,
+        "french": "Elle est jeune et heureuse.",
+        "english": "She is young and happy.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 34,
+        "french": "Mon téléphone est très vieux.",
+        "english": "My phone is very old.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 35,
+        "french": "Peux-tu épeler ce mot ?",
+        "english": "Can you (informal) spell this word?",
+        "alternatives": [
+          "Tu peux épeler ce mot ?",
+          "Est-ce que tu peux épeler ce mot ?"
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 36,
+        "french": "Que signifie cette phrase ?",
+        "english": "What does this sentence mean?",
+        "alternatives": [
+          "Qu'est-ce que cette phrase signifie ?",
+          "Que veut dire cette phrase ?"
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 37,
+        "french": "Ils construisent une grande maison.",
+        "english": "They are building a big house.",
+        "alternatives": [
+          "Elles construisent une grande maison."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 38,
+        "french": "Elle donne un livre à son ami.",
+        "english": "She gives a book to her friend.",
+        "alternatives": [
+          "Elle donne un livre à son amie."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 39,
+        "french": "Où est la police ?",
+        "english": "Where are the police?",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 40,
+        "french": "Je n'aime pas le froid.",
+        "english": "I do not like the cold.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 41,
+        "french": "Nous utilisons un téléphone pour travailler.",
+        "english": "We use a phone to work.",
+        "alternatives": [
+          "On utilise un téléphone pour travailler."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 42,
+        "french": "C'est une question très simple.",
+        "english": "It is a very simple question.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 43,
+        "french": "Il est grand et mince.",
+        "english": "He is tall and thin.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 44,
+        "french": "Votre hôtel est près du parc.",
+        "english": "Your (formal) hotel is close to the park.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 45,
+        "french": "Je lis un livre avant l'école.",
+        "english": "I read a book before school.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 46,
+        "french": "Tu es triste sans ton ami.",
+        "english": "You (informal) are sad without your friend.",
+        "alternatives": [
+          "Tu es triste sans ton amie."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 47,
+        "french": "Il y a un animal dans la maison.",
+        "english": "There is an animal in the house.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 48,
+        "french": "Elles regardent un film ensemble.",
+        "english": "They (fem.) are watching a film together.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 49,
+        "french": "La banane est jaune, pas verte.",
+        "english": "The banana is yellow, not green.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 50,
+        "french": "Il pense à son voyage.",
+        "english": "He is thinking about his trip.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 51,
+        "french": "La rose blanche est pour toi.",
+        "english": "The white rose is for you (informal).",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 52,
+        "french": "Le sport est important pour moi.",
+        "english": "Sport is important to me.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 53,
+        "french": "Il y a un problème entre nous.",
+        "english": "There is a problem between us.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 54,
+        "french": "Elle écoute de la musique pendant le voyage.",
+        "english": "She listens to music during the trip.",
+        "alternatives": [
+          "Elle écoute la musique pendant le voyage."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 55,
+        "french": "Ce n'est pas assez chaud.",
+        "english": "It is not hot enough.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 56,
+        "french": "Vous êtes contre cette idée ?",
+        "english": "Are you (formal) against this idea?",
+        "alternatives": [
+          "Êtes-vous contre cette idée ?",
+          "Est-ce que vous êtes contre cette idée ?"
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 57,
+        "french": "On ne peut pas tout faire.",
+        "english": "We cannot do everything.",
+        "alternatives": [
+          "Nous ne pouvons pas tout faire."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 58,
+        "french": "Je mets la photo sur la table.",
+        "english": "I put the photo on the table.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 59,
+        "french": "Il y a beaucoup de lumière ici.",
+        "english": "There is a lot of light here.",
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      },
+      {
+        "id": 60,
+        "french": "Si tu veux, nous pouvons jouer.",
+        "english": "If you (informal) want, we can play.",
+        "alternatives": [
+          "Si tu veux, on peut jouer."
+        ],
+        "read_correct": 0,
+        "translate_correct": 0,
+        "incorrect_count": 0,
+        "learned": false
+      }
+    ],
+    "last_attempt": null
+  }
 }

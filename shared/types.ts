@@ -99,6 +99,7 @@ export interface HeadResponse {
   correctCount: number;
   incorrectCount: number;
   score: number;
+  hint: string | null;
 }
 
 export interface GuessResponse extends HeadResponse {

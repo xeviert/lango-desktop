@@ -1,5 +1,6 @@
-import { useRef, useEffect } from 'react';
+import { useRef, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
+import { Lightbulb } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -12,6 +13,7 @@ import { useFrenchTTS } from '@/hooks/useFrenchTTS';
 
 interface GuessingViewProps {
   nextWord: string;
+  hint: string | null;
   score: number;
   correctCount: number;
   incorrectCount: number;
@@ -23,6 +25,7 @@ interface GuessingViewProps {
 
 export function GuessingView({
   nextWord,
+  hint,
   score,
   correctCount,
   incorrectCount,
@@ -33,8 +36,10 @@ export function GuessingView({
 }: GuessingViewProps) {
   const inputRef = useRef<HTMLInputElement>(null);
   const { speak } = useFrenchTTS();
+  const [showHint, setShowHint] = useState(false);
 
   useEffect(() => {
+    setShowHint(false);
     inputRef.current?.focus();
     if (audioEnabled && nextWord) speak(nextWord);
   }, [nextWord]);
@@ -71,6 +76,29 @@ export function GuessingView({
             >
               {nextWord}
             </motion.span>
+            {hint && (showHint ? (
+              <motion.p
+                initial={{ opacity: 0, y: -4 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="mt-2 max-w-md text-sm text-gray-600 italic"
+              >
+                {hint}
+              </motion.p>
+            ) : (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                className="mt-2 text-amber-600 border-amber-300 hover:bg-amber-50"
+                onClick={() => {
+                  setShowHint(true);
+                  inputRef.current?.focus();
+                }}
+              >
+                <Lightbulb className="w-3.5 h-3.5 mr-1" />
+                Show hint
+              </Button>
+            ))}
           </CardContent>
         </Card>
       </div>

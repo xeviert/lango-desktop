@@ -19,6 +19,7 @@ interface LearningState {
   correctCount: number;
   incorrectCount: number;
   nextWord: string;
+  hint: string | null;
   score: number;
   previousScore: number;
   isCorrect: boolean;
@@ -30,14 +31,14 @@ interface LearningState {
 }
 
 type LearningAction =
-  | { type: 'LOAD_SUCCESS'; words: Word[]; language: Language; nextWord: string; score: number; correctCount: number; incorrectCount: number }
+  | { type: 'LOAD_SUCCESS'; words: Word[]; language: Language; nextWord: string; hint: string | null; score: number; correctCount: number; incorrectCount: number }
   | { type: 'LOAD_ERROR'; error: string }
   | { type: 'SET_VIEW'; view: 'pool' | 'guessing' }
   | { type: 'SET_GUESS'; guess: string }
-  | { type: 'GUESS_RESULT'; nextWord: string; score: number; correctCount: number; incorrectCount: number; isCorrect: boolean; translation: string }
-  | { type: 'NEXT_WORD'; original: string; correctCount: number; incorrectCount: number }
+  | { type: 'GUESS_RESULT'; nextWord: string; hint: string | null; score: number; correctCount: number; incorrectCount: number; isCorrect: boolean; translation: string }
+  | { type: 'NEXT_WORD'; original: string; hint: string | null; correctCount: number; incorrectCount: number }
   | { type: 'SHOW_RESET_MODAL'; show: boolean }
-  | { type: 'RESET_SUCCESS'; words: Word[]; language: Language; nextWord: string; score: number; correctCount: number; incorrectCount: number }
+  | { type: 'RESET_SUCCESS'; words: Word[]; language: Language; nextWord: string; hint: string | null; score: number; correctCount: number; incorrectCount: number }
   | { type: 'RESET_ERROR'; error: string };
 
 const initialState: LearningState = {
@@ -49,6 +50,7 @@ const initialState: LearningState = {
   correctCount: 0,
   incorrectCount: 0,
   nextWord: '',
+  hint: null,
   score: 0,
   previousScore: 0,
   isCorrect: true,
@@ -67,6 +69,7 @@ function reducer(state: LearningState, action: LearningAction): LearningState {
         words: action.words,
         language: action.language,
         nextWord: action.nextWord,
+        hint: action.hint,
         original: action.nextWord,
         score: action.score,
         correctCount: action.correctCount,
@@ -83,6 +86,7 @@ function reducer(state: LearningState, action: LearningAction): LearningState {
       return {
         ...state,
         nextWord: action.nextWord,
+        hint: action.hint,
         previousScore: state.score,
         score: action.score,
         correctCount: action.correctCount,
@@ -97,6 +101,7 @@ function reducer(state: LearningState, action: LearningAction): LearningState {
         ...state,
         showResults: false,
         original: action.original,
+        hint: action.hint,
         correctCount: action.correctCount,
         incorrectCount: action.incorrectCount,
       };
@@ -108,6 +113,7 @@ function reducer(state: LearningState, action: LearningAction): LearningState {
         words: action.words,
         language: action.language,
         nextWord: action.nextWord,
+        hint: action.hint,
         original: action.nextWord,
         score: action.score,
         correctCount: action.correctCount,
@@ -147,6 +153,7 @@ export default function LearningRoute() {
           words: langData.words,
           language: langData.language,
           nextWord: wordData.nextWord,
+          hint: wordData.hint,
           score: wordData.score,
           correctCount: wordData.correctCount,
           incorrectCount: wordData.incorrectCount,
@@ -164,6 +171,7 @@ export default function LearningRoute() {
         dispatch({
           type: 'GUESS_RESULT',
           nextWord: data.nextWord,
+          hint: data.hint,
           score: data.score,
           correctCount: data.correctCount,
           incorrectCount: data.incorrectCount,
@@ -182,6 +190,7 @@ export default function LearningRoute() {
         dispatch({
           type: 'NEXT_WORD',
           original: res.nextWord,
+          hint: res.hint,
           correctCount: res.correctCount,
           incorrectCount: res.incorrectCount,
         });
@@ -200,6 +209,7 @@ export default function LearningRoute() {
             words: langData.words,
             language: langData.language,
             nextWord: res.nextWord,
+            hint: res.hint,
             score: res.score,
             correctCount: res.correctCount,
             incorrectCount: res.incorrectCount,
@@ -211,7 +221,7 @@ export default function LearningRoute() {
       });
   }, []);
 
-  const { view, showResults, showResetModal, error, words, score, nextWord, correctCount, incorrectCount, streak, isCorrect, guess, original, translation, previousScore } = state;
+  const { view, showResults, showResetModal, error, words, score, nextWord, hint, correctCount, incorrectCount, streak, isCorrect, guess, original, translation, previousScore } = state;
 
   return (
     <>
@@ -253,6 +263,7 @@ export default function LearningRoute() {
         {!error && view === 'guessing' && !showResults && (
           <GuessingView
             nextWord={nextWord}
+            hint={hint}
             score={score}
             correctCount={correctCount}
             incorrectCount={incorrectCount}

@@ -5,6 +5,18 @@ import { isCloseEnough } from './fuzzy-match'
 import type { DataFile, SeedWord, HeadResponse, GuessResponse, AllWordsLearnedResponse } from '../../../shared/types'
 
 let seedVocabulary: string[] | null = null
+let hints: Record<string, string> | null = null
+
+function getHint(id: number): string | null {
+  if (!hints) {
+    try {
+      hints = JSON.parse(fs.readFileSync(config.HINTS_FILE, 'utf8'))
+    } catch {
+      hints = {}
+    }
+  }
+  return hints![id] ?? null
+}
 
 // Mastered words get removed from data.words, so the seed is the full vocabulary when available.
 function getVocabulary(data: DataFile): string[] {
@@ -38,6 +50,7 @@ const LanguageService = {
       correctCount: word.correct_count,
       incorrectCount: word.incorrect_count,
       score: data.language.total_score,
+      hint: getHint(word.id),
     }
   },
 
@@ -73,6 +86,7 @@ const LanguageService = {
       correctCount: next.correct_count,
       incorrectCount: next.incorrect_count,
       score: data.language.total_score,
+      hint: getHint(next.id),
       translation: word.translation,
       isCorrect,
     }
@@ -102,6 +116,7 @@ const LanguageService = {
       correctCount: word.correct_count,
       incorrectCount: word.incorrect_count,
       score: 0,
+      hint: getHint(word.id),
     }
   },
 

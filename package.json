@@ -49,6 +49,10 @@
       {
         "from": "spaced-repetition-api/data/phase2-seed.json",
         "to": "phase2-seed.json"
+      },
+      {
+        "from": "spaced-repetition-api/data/hints.json",
+        "to": "hints.json"
       }
     ],
     "win": {

@@ -1,5 +1,5 @@
 import config from '../config';
-import type { LanguageAndWordsResponse, HeadResponse, GuessResponse } from '../../../shared/types';
+import type { AnswerLang, LanguageAndWordsResponse, HeadResponse, GuessResponse } from '../../../shared/types';
 
 const LanguageApiService = {
   getLanguageAndWords(): Promise<LanguageAndWordsResponse> {
@@ -12,8 +12,8 @@ const LanguageApiService = {
     });
   },
 
-  getCurrentWord(): Promise<HeadResponse> {
-    return fetch(`${config.API_ENDPOINT}/language/head`).then((res) => {
+  getCurrentWord(lang: AnswerLang): Promise<HeadResponse> {
+    return fetch(`${config.API_ENDPOINT}/language/head?lang=${lang}`).then((res) => {
       if (!res.ok) {
         return res.json().then((e) => {
           return Promise.reject(e);
@@ -24,11 +24,11 @@ const LanguageApiService = {
     });
   },
 
-  handleSubmitGuess(guess: string): Promise<GuessResponse> {
+  handleSubmitGuess(guess: string, lang: AnswerLang): Promise<GuessResponse> {
     return fetch(`${config.API_ENDPOINT}/language/guess`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ guess }),
+      body: JSON.stringify({ guess, lang }),
     }).then((res) => {
       if (!res.ok) {
         return res.json().then((e) => {
@@ -39,8 +39,8 @@ const LanguageApiService = {
       }
     });
   },
-  resetCounts(): Promise<HeadResponse> {
-    return fetch(`${config.API_ENDPOINT}/language/reset`, {
+  resetCounts(lang: AnswerLang): Promise<HeadResponse> {
+    return fetch(`${config.API_ENDPOINT}/language/reset?lang=${lang}`, {
       method: 'POST',
     }).then((res) => {
       if (!res.ok) {

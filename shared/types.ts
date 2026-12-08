@@ -94,6 +94,8 @@ export interface SeedWord {
 }
 
 // API responses
+export type AnswerLang = 'en' | 'es';
+
 export interface HeadResponse {
   nextWord: string;
   correctCount: number;

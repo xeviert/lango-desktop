@@ -9,7 +9,9 @@ import { ScoreBadge } from '@/components/gamification/ScoreBadge';
 import { StatsPills } from '@/components/gamification/StatsPills';
 import { StreakCounter } from '@/components/gamification/StreakCounter';
 import { AudioToggle } from '@/components/gamification/AudioToggle';
+import { AnswerLangToggle } from '@/components/gamification/AnswerLangToggle';
 import { useFrenchTTS } from '@/hooks/useFrenchTTS';
+import type { AnswerLang } from '../../../../../shared/types';
 
 interface GuessingViewProps {
   nextWord: string;
@@ -20,6 +22,8 @@ interface GuessingViewProps {
   streak: number;
   audioEnabled: boolean;
   onToggleAudio: () => void;
+  answerLang: AnswerLang;
+  onChangeLang: (lang: AnswerLang) => void;
   onGuess: (guess: string) => void;
 }
 
@@ -32,6 +36,8 @@ export function GuessingView({
   streak,
   audioEnabled,
   onToggleAudio,
+  answerLang,
+  onChangeLang,
   onGuess,
 }: GuessingViewProps) {
   const inputRef = useRef<HTMLInputElement>(null);
@@ -60,12 +66,13 @@ export function GuessingView({
           <ScoreBadge score={score} />
           <StreakCounter streak={streak} />
           <AudioToggle enabled={audioEnabled} onToggle={onToggleAudio} />
+          <AnswerLangToggle lang={answerLang} onChange={onChangeLang} />
         </div>
 
         <Card className="border-b-4 border-b-blue-500 animate-float">
           <CardContent className="py-7 px-5 flex flex-col items-center gap-2">
             <span className="text-[0.65rem] font-bold uppercase tracking-[0.12em] text-gray-400">
-              Translate
+              {answerLang === 'es' ? 'Traduce al español' : 'Translate to English'}
             </span>
             <motion.span
               key={nextWord}
@@ -96,7 +103,7 @@ export function GuessingView({
                 }}
               >
                 <Lightbulb className="w-3.5 h-3.5 mr-1" />
-                Show hint
+                {answerLang === 'es' ? 'Ver pista' : 'Show hint'}
               </Button>
             ))}
           </CardContent>
@@ -105,13 +112,13 @@ export function GuessingView({
 
       <form onSubmit={handleSubmit} className="text-center space-y-3">
         <Label htmlFor="guess-input" className="text-blue-600 block">
-          What's your translation?
+          {answerLang === 'es' ? '¿Cuál es tu traducción?' : "What's your translation?"}
         </Label>
         <Input
           ref={inputRef}
           id="guess-input"
           name="guess-input"
-          placeholder="Type your answer..."
+          placeholder={answerLang === 'es' ? 'Escribe tu respuesta...' : 'Type your answer...'}
           className="w-4/5 mx-auto text-center h-12 text-base"
           required
           autoComplete="off"

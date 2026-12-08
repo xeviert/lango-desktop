@@ -53,6 +53,10 @@
       {
         "from": "spaced-repetition-api/data/hints.json",
         "to": "hints.json"
+      },
+      {
+        "from": "spaced-repetition-api/data/es.json",
+        "to": "es.json"
       }
     ],
     "win": {

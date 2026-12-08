@@ -2,24 +2,46 @@ import fs from 'fs'
 import config from '../config'
 import { readData, writeData } from '../data-file'
 import { isCloseEnough } from './fuzzy-match'
-import type { DataFile, SeedWord, HeadResponse, GuessResponse, AllWordsLearnedResponse } from '../../../shared/types'
+import type { AnswerLang, DataFile, SeedWord, Word, HeadResponse, GuessResponse, AllWordsLearnedResponse } from '../../../shared/types'
 
 let seedVocabulary: string[] | null = null
 let hints: Record<string, string> | null = null
+let spanish: Record<string, SpanishEntry> | null = null
 
-function getHint(id: number): string | null {
-  if (!hints) {
-    try {
-      hints = JSON.parse(fs.readFileSync(config.HINTS_FILE, 'utf8'))
-    } catch {
-      hints = {}
-    }
+interface SpanishEntry {
+  translation: string
+  accept?: string[]
+  hint?: string
+}
+
+function readJson<T>(file: string, fallback: T): T {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'))
+  } catch {
+    return fallback
   }
+}
+
+function getSpanish(): Record<string, SpanishEntry> {
+  if (!spanish) spanish = readJson(config.ES_FILE, {})
+  return spanish!
+}
+
+function getHint(id: number, lang: AnswerLang): string | null {
+  if (lang === 'es') return getSpanish()[id]?.hint ?? null
+  if (!hints) hints = readJson(config.HINTS_FILE, {})
   return hints![id] ?? null
 }
 
+// Falls back to English if a word has no Spanish entry.
+function getTranslation(word: Word, lang: AnswerLang): string {
+  return (lang === 'es' && getSpanish()[word.id]?.translation) || word.translation
+}
+
 // Mastered words get removed from data.words, so the seed is the full vocabulary when available.
-function getVocabulary(data: DataFile): string[] {
+function getVocabulary(data: DataFile, lang: AnswerLang): string[] {
+  if (lang === 'es')
+    return Object.values(getSpanish()).flatMap(e => [e.translation, ...(e.accept ?? [])])
   if (!seedVocabulary) {
     try {
       const seed: SeedWord[] = JSON.parse(fs.readFileSync(config.SEED_FILE, 'utf8'))
@@ -42,7 +64,7 @@ const LanguageService = {
     return data.words
   },
 
-  getHead(): HeadResponse {
+  getHead(lang: AnswerLang = 'en'): HeadResponse {
     const data = readData()
     const word = data.words[0]
     return {
@@ -50,14 +72,16 @@ const LanguageService = {
       correctCount: word.correct_count,
       incorrectCount: word.incorrect_count,
       score: data.language.total_score,
-      hint: getHint(word.id),
+      hint: getHint(word.id, lang),
     }
   },
 
-  submitGuess(guess: string): GuessResponse | AllWordsLearnedResponse {
+  submitGuess(guess: string, lang: AnswerLang = 'en'): GuessResponse | AllWordsLearnedResponse {
     const data = readData()
     const word = data.words[0]
-    const isCorrect = isCloseEnough(guess, word.translation, getVocabulary(data))
+    const translation = getTranslation(word, lang)
+    const accept = lang === 'es' ? getSpanish()[word.id]?.accept : undefined
+    const isCorrect = isCloseEnough(guess, translation, getVocabulary(data, lang), { lang, accept })
 
     if (isCorrect) {
       word.correct_count++
@@ -86,13 +110,13 @@ const LanguageService = {
       correctCount: next.correct_count,
       incorrectCount: next.incorrect_count,
       score: data.language.total_score,
-      hint: getHint(next.id),
-      translation: word.translation,
+      hint: getHint(next.id, lang),
+      translation,
       isCorrect,
     }
   },
 
-  resetCounts(): HeadResponse {
+  resetCounts(lang: AnswerLang = 'en'): HeadResponse {
     const data = readData()
     const seed: SeedWord[] = JSON.parse(fs.readFileSync(config.SEED_FILE, 'utf8'))
 
@@ -116,7 +140,7 @@ const LanguageService = {
       correctCount: word.correct_count,
       incorrectCount: word.incorrect_count,
       score: 0,
-      hint: getHint(word.id),
+      hint: getHint(word.id, lang),
     }
   },
 

@@ -8,7 +8,7 @@ import { WordPoolView } from './components/WordPoolView';
 import { GuessingView } from './components/GuessingView';
 import { ResultsView } from './components/ResultsView';
 import { ResetDialog } from './components/ResetDialog';
-import type { Word, Language } from '../../../../shared/types';
+import type { AnswerLang, Word, Language } from '../../../../shared/types';
 
 interface LearningState {
   view: 'pool' | 'guessing';
@@ -37,6 +37,7 @@ type LearningAction =
   | { type: 'SET_GUESS'; guess: string }
   | { type: 'GUESS_RESULT'; nextWord: string; hint: string | null; score: number; correctCount: number; incorrectCount: number; isCorrect: boolean; translation: string }
   | { type: 'NEXT_WORD'; original: string; hint: string | null; correctCount: number; incorrectCount: number }
+  | { type: 'SET_HINT'; hint: string | null }
   | { type: 'SHOW_RESET_MODAL'; show: boolean }
   | { type: 'RESET_SUCCESS'; words: Word[]; language: Language; nextWord: string; hint: string | null; score: number; correctCount: number; incorrectCount: number }
   | { type: 'RESET_ERROR'; error: string };
@@ -105,6 +106,8 @@ function reducer(state: LearningState, action: LearningAction): LearningState {
         correctCount: action.correctCount,
         incorrectCount: action.incorrectCount,
       };
+    case 'SET_HINT':
+      return { ...state, hint: action.hint };
     case 'SHOW_RESET_MODAL':
       return { ...state, showResetModal: action.show };
     case 'RESET_SUCCESS':
@@ -133,6 +136,18 @@ export default function LearningRoute() {
     return stored === null ? true : stored === 'true';
   });
 
+  const [answerLang, setAnswerLang] = useState<AnswerLang>(() =>
+    localStorage.getItem('lango-answer-lang') === 'es' ? 'es' : 'en'
+  );
+
+  const handleChangeLang = useCallback((lang: AnswerLang) => {
+    setAnswerLang(lang);
+    localStorage.setItem('lango-answer-lang', lang);
+    LanguageApiService.getCurrentWord(lang)
+      .then((res) => dispatch({ type: 'SET_HINT', hint: res.hint }))
+      .catch(() => {});
+  }, []);
+
   const handleToggleAudio = useCallback(() => {
     setAudioEnabled((prev) => {
       const next = !prev;
@@ -145,7 +160,7 @@ export default function LearningRoute() {
   useEffect(() => {
     Promise.all([
       LanguageApiService.getLanguageAndWords(),
-      LanguageApiService.getCurrentWord(),
+      LanguageApiService.getCurrentWord(answerLang),
     ])
       .then(([langData, wordData]) => {
         dispatch({
@@ -166,7 +181,7 @@ export default function LearningRoute() {
 
   const handleGuess = useCallback((guess: string) => {
     dispatch({ type: 'SET_GUESS', guess });
-    LanguageApiService.handleSubmitGuess(guess)
+    LanguageApiService.handleSubmitGuess(guess, answerLang)
       .then((data) => {
         dispatch({
           type: 'GUESS_RESULT',
@@ -182,10 +197,10 @@ export default function LearningRoute() {
       .catch(() => {
         dispatch({ type: 'LOAD_ERROR', error: 'Could not submit guess. Is the API running?' });
       });
-  }, []);
+  }, [answerLang]);
 
   const handleNextWord = useCallback(() => {
-    LanguageApiService.getCurrentWord()
+    LanguageApiService.getCurrentWord(answerLang)
       .then((res) => {
         dispatch({
           type: 'NEXT_WORD',
@@ -198,10 +213,10 @@ export default function LearningRoute() {
       .catch(() => {
         dispatch({ type: 'LOAD_ERROR', error: 'Could not load word. Is the API running?' });
       });
-  }, []);
+  }, [answerLang]);
 
   const handleResetConfirm = useCallback(() => {
-    LanguageApiService.resetCounts()
+    LanguageApiService.resetCounts(answerLang)
       .then((res) => {
         return LanguageApiService.getLanguageAndWords().then((langData) => {
           dispatch({
@@ -219,7 +234,7 @@ export default function LearningRoute() {
       .catch(() => {
         dispatch({ type: 'RESET_ERROR', error: 'Reset failed. Is the API running?' });
       });
-  }, []);
+  }, [answerLang]);
 
   const { view, showResults, showResetModal, error, words, score, nextWord, hint, correctCount, incorrectCount, streak, isCorrect, guess, original, translation, previousScore } = state;
 
@@ -256,6 +271,8 @@ export default function LearningRoute() {
             score={score}
             audioEnabled={audioEnabled}
             onToggleAudio={handleToggleAudio}
+            answerLang={answerLang}
+            onChangeLang={handleChangeLang}
             onStartPractice={() => dispatch({ type: 'SET_VIEW', view: 'guessing' })}
           />
         )}
@@ -270,6 +287,8 @@ export default function LearningRoute() {
             streak={streak}
             audioEnabled={audioEnabled}
             onToggleAudio={handleToggleAudio}
+            answerLang={answerLang}
+            onChangeLang={handleChangeLang}
             onGuess={handleGuess}
           />
         )}

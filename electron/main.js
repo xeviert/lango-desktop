@@ -54,6 +54,7 @@ app.whenReady().then(() => {
     config.DATA_FILE = dataFilePath;
     config.SEED_FILE = path.join(process.resourcesPath, 'seed.json');
     config.HINTS_FILE = path.join(process.resourcesPath, 'hints.json');
+    config.ES_FILE = path.join(process.resourcesPath, 'es.json');
     config.SPEAKING_SEED_FILE = path.join(process.resourcesPath, 'phase2-seed.json');
     config.MODEL_CACHE_DIR = path.join(app.getPath('userData'), 'models');
 

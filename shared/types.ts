@@ -16,6 +16,53 @@ export interface DataFile {
   language: Language;
   words: Word[];
   speaking?: SpeakingData;
+  civic?: CivicData;
+}
+
+// Examen civique (CSP) multiple choice
+export interface CivicSeedQuestion {
+  id: number;
+  category: string;
+  question: string;
+  answer: string;
+  incorrect: string[];
+}
+
+export interface CivicQuestionState {
+  id: number;
+  streak: number;
+  correct_count: number;
+  incorrect_count: number;
+  learned: boolean;
+}
+
+export interface CivicData {
+  score: number;
+  queue: CivicQuestionState[];
+}
+
+export interface CivicProgress {
+  total: number;
+  learned: number;
+  score: number;
+}
+
+export interface CivicHeadResponse extends CivicProgress {
+  allLearned: false;
+  question: { id: number; category: string; question: string; choices: string[] };
+  streak: number;
+  target: number;
+}
+
+export interface CivicDoneResponse extends CivicProgress {
+  allLearned: true;
+}
+
+export interface CivicAnswerResponse extends CivicProgress {
+  questionId: number;
+  isCorrect: boolean;
+  correctAnswer: string;
+  justLearned: boolean;
 }
 
 // Phase 2: speaking sentences

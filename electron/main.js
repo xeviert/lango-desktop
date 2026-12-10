@@ -56,6 +56,7 @@ app.whenReady().then(() => {
     config.HINTS_FILE = path.join(process.resourcesPath, 'hints.json');
     config.ES_FILE = path.join(process.resourcesPath, 'es.json');
     config.SPEAKING_SEED_FILE = path.join(process.resourcesPath, 'phase2-seed.json');
+    config.CIVIC_FILE = path.join(process.resourcesPath, 'civic.json');
     config.MODEL_CACHE_DIR = path.join(app.getPath('userData'), 'models');
 
     const expressApp = require(path.join(apiBasePath, 'app.js')).default;

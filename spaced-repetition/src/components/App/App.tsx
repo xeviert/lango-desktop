@@ -6,6 +6,7 @@ import Header from '@/components/Header/Header';
 import DashboardRoute from '@/routes/DashboardRoute/DashboardRoute';
 import LearningRoute from '@/routes/LearningRoute/LearningRoute';
 import SpeakingRoute from '@/routes/SpeakingRoute/SpeakingRoute';
+import CivicRoute from '@/routes/CivicRoute/CivicRoute';
 import NotFoundRoute from '@/routes/NotFoundRoute/NotFoundRoute';
 
 const pageTransition = {
@@ -51,6 +52,14 @@ export default function App() {
                   element={
                     <AnimatedPage>
                       <SpeakingRoute />
+                    </AnimatedPage>
+                  }
+                />
+                <Route
+                  path="/civic"
+                  element={
+                    <AnimatedPage>
+                      <CivicRoute />
                     </AnimatedPage>
                   }
                 />

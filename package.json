@@ -57,6 +57,10 @@
       {
         "from": "spaced-repetition-api/data/es.json",
         "to": "es.json"
+      },
+      {
+        "from": "spaced-repetition-api/data/civic.json",
+        "to": "civic.json"
       }
     ],
     "win": {

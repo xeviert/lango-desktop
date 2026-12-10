@@ -6,6 +6,7 @@ import config from './config'
 import errorHandler from './middleware/error-handler'
 import languageRouter from './language/language-router'
 import speakingRouter from './speaking/speaking-router'
+import civicRouter from './civic/civic-router'
 
 const app = express()
 
@@ -19,6 +20,7 @@ app.use(helmet())
 
 app.use('/api/language', languageRouter)
 app.use('/api/speaking', speakingRouter)
+app.use('/api/civic', civicRouter)
 
 app.get('/', (_req, res) => {
   res.send('Hello, Lango!')

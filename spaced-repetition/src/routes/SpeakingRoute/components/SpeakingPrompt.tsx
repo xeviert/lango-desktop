@@ -3,12 +3,13 @@ import { Volume2, SkipForward } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import type { RecorderState } from '@/hooks/useRecorder';
-import type { SpeakingHeadResponse } from '../../../../../shared/types';
+import type { AnswerLang, SpeakingHeadResponse } from '../../../../../shared/types';
 import { MicButton } from './MicButton';
 import { StepPills } from './StepPills';
 
 interface SpeakingPromptProps {
   head: SpeakingHeadResponse;
+  lang: AnswerLang;
   recorderState: RecorderState | 'checking';
   level: number;
   modelReady: boolean;
@@ -31,6 +32,7 @@ function hintFor(state: RecorderState | 'checking', modelReady: boolean): string
 
 export function SpeakingPrompt({
   head,
+  lang,
   recorderState,
   level,
   modelReady,
@@ -41,6 +43,8 @@ export function SpeakingPrompt({
 }: SpeakingPromptProps) {
   const reading = head.mode === 'read';
   const idle = recorderState === 'idle';
+  const es = lang === 'es';
+  const translation = (es && head.sentence.spanish) || head.sentence.english;
 
   return (
     <div className="space-y-6">
@@ -49,7 +53,7 @@ export function SpeakingPrompt({
       <Card className="border-b-4 border-b-blue-500">
         <CardContent className="py-7 px-6 flex flex-col items-center gap-3 text-center">
           <span className="text-[0.65rem] font-bold uppercase tracking-[0.12em] text-gray-400">
-            {reading ? 'Read this aloud' : 'Say this in French'}
+            {reading ? (es ? 'Lee esto en voz alta' : 'Read this aloud') : es ? 'Dilo en francés' : 'Say this in French'}
           </span>
           <motion.p
             key={`${head.sentence.id}-${head.mode}`}
@@ -58,9 +62,9 @@ export function SpeakingPrompt({
             transition={{ type: 'spring', stiffness: 300, damping: 22 }}
             className="text-[1.75rem] leading-snug font-extrabold text-[#1a202c]"
           >
-            {reading ? head.sentence.french : head.sentence.english}
+            {reading ? head.sentence.french : translation}
           </motion.p>
-          {reading && <p className="text-sm text-gray-500">{head.sentence.english}</p>}
+          {reading && <p className="text-sm text-gray-500">{translation}</p>}
           {reading && (
             <Button variant="ghost" size="sm" onClick={onListen} disabled={!idle} className="text-blue-600">
               <Volume2 className="w-4 h-4" />

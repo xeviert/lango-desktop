@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Lock, BookOpen } from 'lucide-react';
+import { Lock } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
 import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
 import LanguageApiService from '@/services/language-api-service';
+import SpeakingApiService from '@/services/speaking-api-service';
 
 interface Phase {
   step: number;
@@ -15,6 +16,12 @@ interface Phase {
   description: string;
   path: string | null;
   unlocked: boolean;
+}
+
+interface PhaseProgress {
+  done: number;
+  total: number;
+  label: string;
 }
 
 const PHASES: Phase[] = [
@@ -33,18 +40,18 @@ const cardVariants = {
 };
 
 export default function DashboardRoute() {
-  const [totalWords, setTotalWords] = useState(0);
-  const [practicedWords, setPracticedWords] = useState(0);
+  const [progress, setProgress] = useState<Record<number, PhaseProgress>>({});
 
   useEffect(() => {
+    const set = (step: number, p: PhaseProgress) => setProgress((prev) => ({ ...prev, [step]: p }));
     LanguageApiService.getLanguageAndWords()
       .then((data) => {
-        setTotalWords(data.words.length);
-        const practiced = data.words.filter(
-          (w) => w.correct_count > 0 || w.incorrect_count > 0
-        ).length;
-        setPracticedWords(practiced);
+        const practiced = data.words.filter((w) => w.correct_count > 0 || w.incorrect_count > 0).length;
+        set(1, { done: practiced, total: data.words.length, label: 'words practiced' });
       })
+      .catch(() => {});
+    SpeakingApiService.getHead()
+      .then((data) => set(2, { done: data.learned, total: data.total, label: 'sentences mastered' }))
       .catch(() => {});
   }, []);
 
@@ -60,26 +67,6 @@ export default function DashboardRoute() {
         </motion.h1>
         <p className="text-lg text-gray-400">Your French Learning Journey</p>
       </div>
-
-      {totalWords > 0 && (
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="mb-8"
-        >
-          <div className="flex items-center justify-between text-sm text-gray-500 mb-2">
-            <span className="flex items-center gap-1.5">
-              <BookOpen className="w-4 h-4" />
-              Progress
-            </span>
-            <span className="font-semibold text-gray-700">
-              {practicedWords}/{totalWords} words practiced
-            </span>
-          </div>
-          <Progress value={practicedWords} max={totalWords} />
-        </motion.div>
-      )}
 
       <div className="flex flex-col items-center">
         {PHASES.map((phase, index) => (
@@ -110,6 +97,16 @@ export default function DashboardRoute() {
                       <div className="text-[0.8rem] text-[#718096] mb-2.5 text-left">
                         {phase.description}
                       </div>
+                      {progress[phase.step]?.total > 0 && (
+                        <div className="mb-3">
+                          <div className="flex justify-end text-xs text-gray-500 mb-1">
+                            <span className="font-semibold text-gray-700">
+                              {progress[phase.step].done}/{progress[phase.step].total} {progress[phase.step].label}
+                            </span>
+                          </div>
+                          <Progress value={progress[phase.step].done} max={progress[phase.step].total} />
+                        </div>
+                      )}
                       <Button variant="gradient" size="sm" asChild>
                         <Link to={phase.path!}>Start</Link>
                       </Button>

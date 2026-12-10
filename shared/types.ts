@@ -72,6 +72,7 @@ export interface SeedSentence {
   id: number;
   french: string;
   english: string;
+  spanish?: string;
   alternatives?: string[];
 }
 
@@ -96,7 +97,7 @@ export interface SpeakingProgress {
 
 export interface SpeakingHeadResponse extends SpeakingProgress {
   allSentencesLearned: false;
-  sentence: { id: number; french: string; english: string };
+  sentence: { id: number; french: string; english: string; spanish?: string };
   mode: SpeakingMode;
   readCorrect: number;
   translateCorrect: number;
@@ -122,6 +123,7 @@ export interface SpeakingAttemptResponse extends SpeakingProgress {
   accuracy: number;
   expected: string;
   english: string;
+  spanish?: string;
   words: WordResult[];
   justLearned: boolean;
 }

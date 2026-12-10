@@ -4,10 +4,11 @@ import { cn } from '@/lib/utils';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ConfettiEffect } from '@/components/gamification/ConfettiEffect';
-import type { SpeakingAttemptResponse } from '../../../../../shared/types';
+import type { AnswerLang, SpeakingAttemptResponse } from '../../../../../shared/types';
 
 interface SpeakingResultProps {
   result: SpeakingAttemptResponse;
+  lang: AnswerLang;
   overridden: boolean;
   learned: boolean;
   onListen: () => void;
@@ -15,7 +16,7 @@ interface SpeakingResultProps {
   onNext: () => void;
 }
 
-export function SpeakingResult({ result, overridden, learned, onListen, onOverride, onNext }: SpeakingResultProps) {
+export function SpeakingResult({ result, lang, overridden, learned, onListen, onOverride, onNext }: SpeakingResultProps) {
   const correct = result.isCorrect || overridden;
 
   return (
@@ -76,7 +77,7 @@ export function SpeakingResult({ result, overridden, learned, onListen, onOverri
                 </span>
               ))}
             </p>
-            <p className="text-sm text-gray-500 mt-1">{result.english}</p>
+            <p className="text-sm text-gray-500 mt-1">{(lang === 'es' && result.spanish) || result.english}</p>
             <Button variant="ghost" size="sm" onClick={onListen} className="text-blue-600 mt-1">
               <Volume2 className="w-4 h-4" />
               Listen

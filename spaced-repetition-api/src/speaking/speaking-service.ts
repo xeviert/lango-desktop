@@ -46,7 +46,7 @@ function ensureSpeaking(data: DataFile): SpeakingData {
   sp.sentences = sp.sentences.filter(s => seedIds.has(s.id))
   for (const s of seed) {
     const existing = byId.get(s.id)
-    if (existing) Object.assign(existing, { french: s.french, english: s.english, alternatives: s.alternatives })
+    if (existing) Object.assign(existing, { french: s.french, english: s.english, spanish: s.spanish, alternatives: s.alternatives })
     else sp.sentences.push(fresh(s))
   }
   data.speaking = sp
@@ -109,7 +109,7 @@ const SpeakingService = {
     if (!s) return { allSentencesLearned: true, ...progress(sp) }
     return {
       allSentencesLearned: false,
-      sentence: { id: s.id, french: s.french, english: s.english },
+      sentence: { id: s.id, french: s.french, english: s.english, spanish: s.spanish },
       mode: modeOf(s),
       readCorrect: s.read_correct,
       translateCorrect: s.translate_correct,
@@ -133,7 +133,7 @@ const SpeakingService = {
     if (!transcript) {
       return {
         sentenceId: s.id, mode, noSpeech: true, transcript: '', isCorrect: false, accuracy: 0,
-        expected: s.french, english: s.english, words: [], justLearned: false, ...progress(sp),
+        expected: s.french, english: s.english, spanish: s.spanish, words: [], justLearned: false, ...progress(sp),
       }
     }
 
@@ -152,6 +152,7 @@ const SpeakingService = {
       accuracy: grade.accuracy,
       expected: grade.expected,
       english: s.english,
+      spanish: s.spanish,
       words: grade.words,
       justLearned: s.learned,
       ...progress(sp),

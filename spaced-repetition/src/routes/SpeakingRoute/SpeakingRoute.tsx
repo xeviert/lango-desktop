@@ -7,6 +7,7 @@ import { Progress } from '@/components/ui/progress';
 import { ScoreBadge } from '@/components/gamification/ScoreBadge';
 import { StreakCounter } from '@/components/gamification/StreakCounter';
 import { AudioToggle } from '@/components/gamification/AudioToggle';
+import { AnswerLangToggle } from '@/components/gamification/AnswerLangToggle';
 import { useRecorder } from '@/hooks/useRecorder';
 import SpeakingApiService from '@/services/speaking-api-service';
 import { ResetDialog } from '../LearningRoute/components/ResetDialog';
@@ -14,6 +15,7 @@ import { SpeakingPrompt } from './components/SpeakingPrompt';
 import { SpeakingResult } from './components/SpeakingResult';
 import { ModelStatusBanner } from './components/ModelStatusBanner';
 import type {
+  AnswerLang,
   SpeakingHeadResponse,
   SpeakingAttemptResponse,
   SpeakingProgress,
@@ -53,6 +55,9 @@ export default function SpeakingRoute() {
   const [streak, setStreak] = useState(0);
   const [showReset, setShowReset] = useState(false);
   const [audioEnabled, setAudioEnabled] = useState(() => localStorage.getItem('lango-audio-enabled') !== 'false');
+  const [answerLang, setAnswerLang] = useState<AnswerLang>(() =>
+    localStorage.getItem('lango-answer-lang') === 'es' ? 'es' : 'en'
+  );
   const sentenceAudio = useSentenceAudio();
 
   const loadHead = useCallback(() => {
@@ -148,6 +153,11 @@ export default function SpeakingRoute() {
       .catch((err: Error) => setError(err.message));
   }, [loadHead]);
 
+  const handleChangeLang = useCallback((lang: AnswerLang) => {
+    setAnswerLang(lang);
+    localStorage.setItem('lango-answer-lang', lang);
+  }, []);
+
   const toggleAudio = useCallback(() => {
     setAudioEnabled((prev) => {
       localStorage.setItem('lango-audio-enabled', String(!prev));
@@ -206,6 +216,7 @@ export default function SpeakingRoute() {
             <ScoreBadge score={progress.score} />
             <StreakCounter streak={streak} />
             <AudioToggle enabled={audioEnabled} onToggle={toggleAudio} />
+            <AnswerLangToggle lang={answerLang} onChange={handleChangeLang} />
           </div>
 
           {progress.total > 0 && (
@@ -239,6 +250,7 @@ export default function SpeakingRoute() {
           {view.kind === 'prompt' && (
             <SpeakingPrompt
               head={view.head}
+              lang={answerLang}
               recorderState={micState}
               level={recorder.level}
               modelReady={model.status === 'ready'}
@@ -253,6 +265,7 @@ export default function SpeakingRoute() {
             <SpeakingResult
               key={`${view.result.sentenceId}-${view.result.mode}`}
               result={view.result}
+              lang={answerLang}
               overridden={view.overridden}
               learned={view.learned}
               onListen={() => sentenceAudio.play(view.result.sentenceId)}
